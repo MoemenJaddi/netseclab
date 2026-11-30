@@ -1,0 +1,26 @@
+default_policy: deny
+rules:
+- name: allow-web-to-app
+  source: 10.0.1.0/24
+  destination: 10.0.2.10
+  protocol: tcp
+  port: 8080
+  action: allow
+- name: allow-app-to-db
+  source: 10.0.2.10
+  destination: 10.0.3.10
+  protocol: tcp
+  port: 5432
+  action: allow
+- name: allow-admin-ssh
+  source: 10.0.9.5
+  destination: 10.0.2.10
+  protocol: tcp
+  port: 22
+  action: allow
+- name: allow-new-flow
+  source: 10.0.1.0/24
+  destination: 10.0.2.10
+  protocol: tcp
+  port: 80
+  action: allow
