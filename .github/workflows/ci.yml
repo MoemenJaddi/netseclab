@@ -20,3 +20,5 @@ jobs:
         run: python src/validate.py
       - name: Non-regression tests
         run: pytest -v
+      - name: Generate K8s NetworkPolicies
+        run: python src/generate_k8s.py

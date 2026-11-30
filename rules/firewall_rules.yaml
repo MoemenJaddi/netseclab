@@ -1,7 +1,7 @@
 default_policy: deny
 rules:
 - name: allow-web-to-app
-  source: any
+  source: 10.0.1.0/24
   destination: 10.0.2.10
   protocol: tcp
   port: 8080

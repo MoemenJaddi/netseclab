@@ -1,0 +1,13 @@
+hosts:
+  web:
+    ip: 10.0.1.0/24
+    label: web
+  app:
+    ip: 10.0.2.10
+    label: app
+  db:
+    ip: 10.0.3.10
+    label: db
+  admin:
+    ip: 10.0.9.5
+    label: admin
